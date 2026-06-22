@@ -23,6 +23,7 @@
             Console.WriteLine(1);
             Console.WriteLine(1);
             Console.WriteLine(1);*/
+            // Добавил изменениеЯ, чтобы было что коммитить в репозиторий.
         }
     }
 }
